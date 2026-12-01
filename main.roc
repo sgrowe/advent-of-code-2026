@@ -15,5 +15,6 @@ main! = |_args| {
 		}
 	}
 
-	Stdout.line!("Day 1 part 1: ${DayOne.part_one($lines).to_str()}")
+	Stdout.line!("Day 1 part 1: ${DayOne.part_one($lines).to_str()}")?
+	Stdout.line!("Day 1 part 1: ${DayOne.part_two($lines).to_str()}")
 }
