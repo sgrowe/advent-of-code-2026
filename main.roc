@@ -15,6 +15,7 @@ main! = |_args| {
 
 	d2_input = Path.read_utf8!("inputs/d2.txt")?
 	Stdout.line!("Day 2 part 1: ${DayTwo.part_one(d2_input).to_str()}")?
+	Stdout.line!("Day 2 part 2: ${DayTwo.part_two(d2_input).to_str()}")?
 
 	Ok({})
 }

@@ -1,5 +1,5 @@
 
-DayOne :: { part_one : List(U64) -> U64 }.{
+DayOne :: { part_one : List(U64) -> U64, part_two : List(U64) -> U64 }.{
 
 	part_one : List(U64) -> U64
 	part_one = |nums| {
